@@ -1,0 +1,36 @@
+{
+  "name": "@ai4privacy/ai4privacy",
+  "version": "0.1.0",
+  "description": "PII detection and masking using AI4Privacy transformer models",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "pii",
+    "privacy",
+    "anonymization",
+    "masking",
+    "gdpr",
+    "nlp",
+    "transformers",
+    "ai4privacy"
+  ],
+  "author": "AI4Privacy <developers@ai4privacy.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI4Privacy/a4p-javascript-module"
+  },
+  "homepage": "https://ai4privacy.com",
+  "dependencies": {
+    "@huggingface/transformers": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
